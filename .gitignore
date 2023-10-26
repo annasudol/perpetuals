@@ -12,3 +12,4 @@ test-ledger
 
 .pnp.*
 .yarn/
+config.bat
